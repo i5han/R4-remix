@@ -1,6 +1,6 @@
 # R4 Remix: Development build
 
-This is a development build of the PC port of **R4: Ridge Racer Type 4**.
+This is a development build of the PC port of **R4**.
 The project is still a work in progress. Please report any issues you come
 across on [GitHub Issues](https://github.com/i5han/R4-remix/issues).
 
@@ -12,7 +12,7 @@ across on [GitHub Issues](https://github.com/i5han/R4-remix/issues).
    [github.com/i5han/R4-remix/releases](https://github.com/i5han/R4-remix/releases)
    and extract it.
 
-2. **Add the disc.** Copy the *R4: Ridge Racer Type 4 US Version* (SLUS-00797)
+2. **Add the disc.** Copy the *R4 US Version* (SLUS-00797)
    `.bin` and `.cue` files into the root folder, next to `r4r.exe`. Only the
    R4 disc is needed, not the bonus disc. The disc image should match the
    Redump MD5:
