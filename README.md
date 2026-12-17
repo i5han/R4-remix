@@ -41,8 +41,8 @@ across on [GitHub Issues](https://github.com/i5han/R4-remix/issues).
    You can also press **`~`** while playing to switch to the next mode
    without leaving the game.
 
-   Remaster mode currently only supported in Helter Skelter, Wonderhill and
-   Out of Blue and about 10 cars.
+   Remaster mode currently only supported in Helter Skelter, Wonderhill,
+   Out of Blue, Edge of the Earth, Brightest Nite and about 10 cars.
 
 ---
 
